@@ -1,6 +1,17 @@
 # Recognizing Patterns
 
-A collection of four Python lessons and practical exercises about recognizing patterns in images and measured data. The work progresses from detecting and describing image objects to classifying shapes, coins, penguin species, and Iris flowers using simple geometric features and distance-based classifiers.
+Recognizing Patterns is a Python-based learning project focused on image processing and pattern classification. The repository contains a series of exercises that show how raw visual or tabular data can be transformed into useful features, measured, and classified using statistical and geometric methods. It is designed as a practical introduction to computer vision and pattern recognition techniques.
+
+## Repository description
+
+This repository brings together four lessons that progressively build understanding in pattern recognition:
+
+1. Detecting and measuring objects in images
+2. Segmenting and analyzing coins from a scene
+3. Comparing distance-based classifiers on penguin and iris data
+4. Evaluating and visualizing classifier performance on a real dataset
+
+The work combines image analysis with classical machine learning concepts such as feature extraction, scaling, distance metrics, and confusion-matrix evaluation.
 
 ## Lessons
 
@@ -93,3 +104,7 @@ The scripts that plot results use Matplotlib; depending on your Python environme
 - Hole filling, contours, and object intensity ranking
 - Feature standardization and distance-based classifiers
 - Confusion matrices, error ratios, train/test evaluation, and PCA visualization
+
+## Summary
+
+This project is a hands-on introduction to pattern recognition. It demonstrates how simple shapes, object properties, and feature vectors can be turned into meaningful classifications using techniques that are foundational in computer vision and machine learning.

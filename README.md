@@ -4,12 +4,13 @@ Recognizing Patterns is a Python-based learning project focused on image process
 
 ## Repository description
 
-This repository brings together four lessons that progressively build understanding in pattern recognition:
+This repository brings together five lessons that progressively build understanding in pattern recognition:
 
 1. Detecting and measuring objects in images
 2. Segmenting and analyzing coins from a scene
 3. Comparing distance-based classifiers on penguin and iris data
 4. Evaluating and visualizing classifier performance on a real dataset
+5. Classifying categorical text-like features with machine-learning models
 
 The work combines image analysis with classical machine learning concepts such as feature extraction, scaling, distance metrics, and confusion-matrix evaluation.
 
@@ -47,6 +48,14 @@ The work combines image analysis with classical machine learning concepts such a
 
 **Result:** Accuracy and predictions for each classifier, printed classifications for the new samples, and a comparison plot with PCA scatter plots and confusion matrices. The plot is saved as `4/iris_results.png` when the script is run from the repository root as described below.
 
+### Lesson 5 — Text-style feature classification
+
+**Goal:** Convert categorical tabular features into numerical feature vectors and compare supervised classifiers.
+
+**What the code does:** `5/Practical-5.py` combines the columns from `5/data.csv` into text-style records, vectorizes them with `CountVectorizer`, and evaluates multinomial Naive Bayes, Bernoulli Naive Bayes, and linear SVM classifiers. `5/practical-5(flower).py` performs the same workflow on `5/flower.csv`, adding a general SVM classifier for the rose, shoeblack plant, and hibiscus classes.
+
+**Result:** Printed test accuracies and predictions for custom samples, plus PCA scatter plots for the test set and confusion matrices for each classifier.
+
 ## Repository layout
 
 ```text
@@ -63,6 +72,11 @@ The work combines image analysis with classical machine learning concepts such a
 4/
   practical-4.py             Train/test classifier comparison on Iris
   iris_results.png           Output plot (created when Lesson 4 runs)
+5/
+  Practical-5.py             Categorical butterfly classification
+  practical-5(flower).py     Categorical flower classification
+  data.csv                   Butterfly feature and class data
+  flower.csv                 Flower feature and class data
 ```
 
 ## Setup
@@ -93,6 +107,12 @@ cd 3/homework-3 && python homework-3-2.py
 
 # Lesson 4
 cd 4 && python practical-4.py
+
+# Lesson 5 butterfly example
+cd 5 && python Practical-5.py
+
+# Lesson 5 flower example
+cd 5 && python "practical-5(flower).py"
 ```
 
 The scripts that plot results use Matplotlib; depending on your Python environment, figures may open in a graphical window. Lesson 4 also saves its plot to `iris_results.png` in the current directory.
@@ -104,6 +124,8 @@ The scripts that plot results use Matplotlib; depending on your Python environme
 - Hole filling, contours, and object intensity ranking
 - Feature standardization and distance-based classifiers
 - Confusion matrices, error ratios, train/test evaluation, and PCA visualization
+- Bag-of-words vectorization of categorical features
+- Multinomial and Bernoulli Naive Bayes, linear SVM, and kernel SVM classification
 
 ## Summary
 
